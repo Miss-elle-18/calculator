@@ -1,0 +1,79 @@
+*{
+    margin : 0; 
+    padding : 0;
+    box-sizing : border-box;
+}
+
+body {
+    min-height : 100vh;
+    background : #7509a7;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    font-family : Arial, sans-serif;
+}
+
+.calculator {
+    width : 320px; /* taille du bloc */
+    padding : 20px; /* espace intérieur du bloc */
+    background : #FFFF; /* l'apparence*/
+    border-radius : 24px; /* du */
+    box-shadow : 0 10px 30px #bc5bc1; /* bloc */
+}
+
+.ecran { /* il faut penser à la taille de l.'ecran, sa couleur, l'espace entre le bord et le texte
+    la couleur du texte, la paile du texte, l'alignement, la forme des coins de l'écran */
+    min-height : 70px;
+    padding : 15px;
+    background : #000000;
+    color : #FFFF;
+    font-size : 2rem;
+    text-align : left;
+    border-radius :10px ; 
+    margin-bottom : 15px; /* l'espace sous l'écran */
+
+}
+
+.touches {
+    display : grid;
+    grid-template-columns : repeat(4, 1fr); /* fr : une part de l'espace libre */
+    gap : 8px;
+
+}
+button { /* les boutons doivent etre légerement ronds, il faut leur donner une taille ainsi qu'aumchiffre inscrit dessus,
+    prévoire, l'effet de clique lorsque le curseur de la souris touche le bouton et leur donner une couleur*/
+    border : none;
+    border-radius : 10px;
+    padding : 18px;
+    font-size : 1.3rem;
+    cursor : pointer;
+    color : white;
+    background :  #a12fc1;
+    transition : 0.15s;
+    font-family : inherit;
+}
+
+button:hover {
+    filter : brightness(1.15);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.operateur {
+    background : #e915c5;
+}
+
+.action {
+    background : #4476fe;
+}
+
+.egal {
+    background : #5c017f;
+    grid-row : span 2;
+}
+
+.zero {
+    grid-column : span 2;
+}
